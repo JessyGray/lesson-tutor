@@ -24,7 +24,7 @@ Read [references/01-materials.md](references/01-materials.md).
 Collect everything for the lesson: the teacher's code files, slides, homework description, and the lesson video or audio if there is one.
 
 - **Study the files first**: read every code file and slide, and list the topics in the order they appear.
-- **Video or audio given?** Transcribe it (see `scripts/transcribe.py`) and read the transcript. Use video + transcript + code together, never the code alone. The transcript tells you what the teacher stressed, which mistakes they warned about and how they reviewed the last homework.
+- **Video or audio given?** Transcribe it yourself, don't ask the student to do it. If you can run commands: install `faster-whisper` and `numpy` (`pip install`), make sure `ffmpeg` is available, convert the video to a 16 kHz mono WAV and run `scripts/transcribe.py` (exact commands in the reference file). Tell the student it takes about a third of the video's length, and start step 2 while it runs if you can. Then read the transcript. Use video + transcript + code together, never the code alone. The transcript tells you what the teacher stressed, which mistakes they warned about and how they reviewed the last homework.
 - **No video?** Build the lesson program from the code files and slides alone: order the topics from simplest to hardest, following the order of the files.
 - Write the topic list. This is the lesson program for step 3.
 
@@ -58,4 +58,4 @@ Read [references/04-homework-coaching.md](references/04-homework-coaching.md).
 
 - If the tool has buttons or decision cards, use them for "Got it / I have a question". Otherwise ask the question as the last line.
 - If the tool can't run code, trace the code by hand in a step table instead.
-- If the tool can't transcribe audio, ask the student for the transcript or subtitles, or go on from the files alone.
+- If the tool can't run commands (for example a web chat), it can't transcribe a long video. Ask the student to run `scripts/transcribe.py` on their computer and upload the transcript, or go on from the files alone.

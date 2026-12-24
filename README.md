@@ -61,7 +61,11 @@ Copy `skills/lesson-tutor` into the skills folder your tool reads:
 
 CodeRabbit reviews pull requests, so it can't teach a lesson. It can do the homework-review part the Lesson Tutor way: hints, not fixes. Copy [`coderabbit/.coderabbit.yaml`](coderabbit/.coderabbit.yaml) to the root of your homework repository.
 
-## Transcribing a lesson video
+## Using it
+
+Put the lesson files and the video in one folder, open an AI tool that can run commands (Claude Code, Codex, Cursor, Copilot, Gemini CLI) in that folder, and say *"teach me this lesson"*. The AI transcribes the video itself.
+
+## Transcribing a lesson video by hand
 
 [`scripts/transcribe.py`](skills/lesson-tutor/scripts/transcribe.py) uses faster-whisper on a normal CPU (a 3-hour lesson takes about an hour):
 
@@ -82,4 +86,6 @@ python skills/lesson-tutor/scripts/transcribe.py lesson.wav --language ru --out 
 3. **Урок.** Одна тема в сообщении, список тем с `[x]`, код небольшими частями, таблица шагов и в конце «Понятно / Есть вопрос».
 4. **Новое ДЗ.** Задачи по одной: точные слова преподавателя, перевод, потом подсказки. **Код пишет сам студент.**
 
-Установка описана выше в разделе [Quick start](#quick-start). AI отвечает на языке студента.
+**Как пользоваться:** скачайте файлы урока вместе с видео в одну папку, откройте в ней Claude Code, Codex или Cursor и напишите «объясни мне этот урок». ИИ сам переведёт видео в текст.
+
+Установка описана выше в разделе [Quick start](#quick-start). ИИ отвечает на языке студента.
