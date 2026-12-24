@@ -1,0 +1,5 @@
+.DS_Store
+lessons/
+*.mp4
+*.wav
+__pycache__/
